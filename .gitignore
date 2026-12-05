@@ -1,0 +1,14 @@
+var/
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+backend/.venv/
+frontend/node_modules/
+frontend/.next/
+frontend/playwright-report/
+frontend/test-results*/
+*.tsbuildinfo
+.hallmark/
+.DS_Store

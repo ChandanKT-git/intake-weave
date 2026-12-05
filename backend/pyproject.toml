@@ -1,0 +1,68 @@
+[project]
+name = "intake-weave"
+version = "0.1.0"
+description = "Local synthetic referral operations and evidence review"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "pydantic>=2.10,<3",
+  "pydantic-settings>=2.7,<3",
+  "sqlalchemy>=2.0.38,<3",
+  "alembic>=1.14,<2",
+  "python-multipart>=0.0.20,<1",
+  "pymupdf>=1.25,<2",
+  "pillow>=11.1,<13",
+  "reportlab>=4.3,<5",
+  "rank-bm25>=0.2.2,<1",
+  "httpx>=0.28,<1",
+  "langgraph>=1.0,<2",
+]
+
+[project.optional-dependencies]
+improved = [
+  "torch==2.9.1+cpu",
+  "sentence-transformers==5.2.0",
+  "transformers==4.57.3",
+  "huggingface-hub==0.36.0",
+  "paddleocr==3.3.2",
+  "paddlex==3.3.10",
+  "paddlepaddle==3.2.2",
+  "faiss-cpu==1.13.1",
+  "numpy==2.2.6",
+  "scipy==1.15.3",
+  "scikit-learn==1.7.2",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[project.scripts]
+intake-weave = "app.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "ruff>=0.11,<1"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

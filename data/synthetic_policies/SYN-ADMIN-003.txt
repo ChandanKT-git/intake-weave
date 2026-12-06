@@ -1,0 +1,23 @@
+Synthetic demo only
+ID: SYN-ADMIN-003
+Version: 1.0
+Service: Neurology consultation
+Payer: Synthetic Horizon Health
+Effective from: 2025-01-01
+Administrative completeness checklist for fictional demo packets only.
+Not a clinical guideline, benefit promise or coverage determination.
+Required document: referral_form
+Required document: clinical_note
+Required document: insurance_card
+Required document: service_order
+Required field: patient_name
+Required field: date_of_birth
+Required field: member_id
+Required field: payer
+Required field: requested_service
+Required field: referring_provider
+Required field: diagnosis_code
+Required field: procedure_code
+Required field: order_date
+Required field: signature
+Required field: clinical_indication

@@ -1,0 +1,3344 @@
+{
+  "cases": [
+    {
+      "bucket": "clean",
+      "case_id": "case-0001",
+      "case_key": "case-0001",
+      "documents": [
+        {
+          "document_id": "case-0001-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1993-02-23",
+                  "page": 1,
+                  "raw_value": "1993-02-23",
+                  "value": "1993-02-23"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN6618400001",
+                  "page": 1,
+                  "raw_value": "SYN6618400001",
+                  "value": "SYN6618400001"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-01",
+                  "page": 1,
+                  "raw_value": "2025-02-01",
+                  "value": "2025-02-01"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0001",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0001",
+                  "value": "Synthetic Patient 0001"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0001/referral_form.pdf",
+          "sha256": "78c4dc8a765723b811353b2415c6a9d729ea1c03c01b5d8be398a93a7f7e8e34"
+        },
+        {
+          "document_id": "case-0001-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1993-02-23",
+                  "page": 1,
+                  "raw_value": "1993-02-23",
+                  "value": "1993-02-23"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN6618400001",
+                  "page": 1,
+                  "raw_value": "SYN6618400001",
+                  "value": "SYN6618400001"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0001",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0001",
+                  "value": "Synthetic Patient 0001"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Clinical note"
+            }
+          ],
+          "path": "synthetic_packets/case-0001/clinical_note.pdf",
+          "sha256": "5e0efe68b4ddce0546fc218f26508729a8fc5fc4b3656c08a9f1f9ef731c5264"
+        },
+        {
+          "document_id": "case-0001-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1993-02-23",
+                  "page": 1,
+                  "raw_value": "1993-02-23",
+                  "value": "1993-02-23"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN6618400001",
+                  "page": 1,
+                  "raw_value": "SYN6618400001",
+                  "value": "SYN6618400001"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0001",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0001",
+                  "value": "Synthetic Patient 0001"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card"
+            }
+          ],
+          "path": "synthetic_packets/case-0001/insurance_card.pdf",
+          "sha256": "f25fa7777f7414d509f066b15e759c932111aaff700e2960786259da42622988"
+        },
+        {
+          "document_id": "case-0001-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1993-02-23",
+                  "page": 1,
+                  "raw_value": "1993-02-23",
+                  "value": "1993-02-23"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN6618400001",
+                  "page": 1,
+                  "raw_value": "SYN6618400001",
+                  "value": "SYN6618400001"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-01",
+                  "page": 1,
+                  "raw_value": "2025-02-01",
+                  "value": "2025-02-01"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0001",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0001",
+                  "value": "Synthetic Patient 0001"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order"
+            }
+          ],
+          "path": "synthetic_packets/case-0001/service_order.pdf",
+          "sha256": "c6bc58b85611894f5b63ce2b0664b8eafafd0c61a9a25b860de04f0ca7fdd49d"
+        },
+        {
+          "document_id": "case-0001-referral-copy",
+          "document_type": "referral_form",
+          "duplicate_of": "case-0001-referral_form",
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1993-02-23",
+                  "page": 1,
+                  "raw_value": "1993-02-23",
+                  "value": "1993-02-23"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN6618400001",
+                  "page": 1,
+                  "raw_value": "SYN6618400001",
+                  "value": "SYN6618400001"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-01",
+                  "page": 1,
+                  "raw_value": "2025-02-01",
+                  "value": "2025-02-01"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0001",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0001",
+                  "value": "Synthetic Patient 0001"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0001/referral_copy.pdf",
+          "sha256": "78c4dc8a765723b811353b2415c6a9d729ea1c03c01b5d8be398a93a7f7e8e34"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1993-02-23",
+        "diagnosis_code": "R69",
+        "member_id": "SYN6618400001",
+        "order_date": "2025-02-01",
+        "patient_name": "Synthetic Patient 0001",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99202",
+        "referring_provider": "Synthetic Provider 01",
+        "requested_service": "Cardiology consultation",
+        "signature": "Synthetic Provider 01"
+      },
+      "expected_findings": [
+        {
+          "document_type": "referral_form",
+          "field": null,
+          "type": "duplicate_document"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0001",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-001"
+      ],
+      "split": "train",
+      "template_family": "family-1"
+    },
+    {
+      "bucket": "clean",
+      "case_id": "case-0002",
+      "case_key": "case-0002",
+      "documents": [
+        {
+          "document_id": "case-0002-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: February 01, 1998",
+                  "page": 1,
+                  "raw_value": "February 01, 1998",
+                  "value": "1998-02-01"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN5063370002",
+                  "page": 1,
+                  "raw_value": "SYN5063370002",
+                  "value": "SYN5063370002"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 02, 2025",
+                  "page": 1,
+                  "raw_value": "February 02, 2025",
+                  "value": "2025-02-02"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0002",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0002",
+                  "value": "Synthetic Patient 0002"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99203",
+                  "page": 1,
+                  "raw_value": "99203",
+                  "value": "99203"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Patient referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0002/referral_form.pdf",
+          "sha256": "ba76e14b285c928f773397142a55a42ee1d784c8103467048714ed4a127bc81b"
+        },
+        {
+          "document_id": "case-0002-clinical_note",
+          "document_type": "mixed",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note",
+            "lab_report"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: February 01, 1998",
+                  "page": 1,
+                  "raw_value": "February 01, 1998",
+                  "value": "1998-02-01"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN5063370002",
+                  "page": 1,
+                  "raw_value": "SYN5063370002",
+                  "value": "SYN5063370002"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0002",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0002",
+                  "value": "Synthetic Patient 0002"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Clinical note - summary"
+            },
+            {
+              "document_type": "lab_report",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "DOB: 1998-02-01",
+                  "page": 2,
+                  "raw_value": "1998-02-01",
+                  "value": "1998-02-01"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0002",
+                  "page": 2,
+                  "raw_value": "Synthetic Patient 0002",
+                  "value": "Synthetic Patient 0002"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 2,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                }
+              },
+              "page": 2,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Lab report - attachment"
+            }
+          ],
+          "path": "synthetic_packets/case-0002/clinical_note.pdf",
+          "sha256": "6cc7ad2b947c193eaf4711d5a3636173b85f0febf4720ed35e2a5debd475c766"
+        },
+        {
+          "document_id": "case-0002-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "DOB: February 01, 1998",
+                  "page": 1,
+                  "raw_value": "February 01, 1998",
+                  "value": "1998-02-01"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN5063370002",
+                  "page": 1,
+                  "raw_value": "SYN5063370002",
+                  "value": "SYN5063370002"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0002",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0002",
+                  "value": "Synthetic Patient 0002"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Health plan insurance card"
+            }
+          ],
+          "path": "synthetic_packets/case-0002/insurance_card.pdf",
+          "sha256": "6f4bbfc2487a5f3c3d49934ea29b3ba5c73039bd0b313f5d8eb0b17229c550cd"
+        },
+        {
+          "document_id": "case-0002-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: February 01, 1998",
+                  "page": 1,
+                  "raw_value": "February 01, 1998",
+                  "value": "1998-02-01"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN5063370002",
+                  "page": 1,
+                  "raw_value": "SYN5063370002",
+                  "value": "SYN5063370002"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 02, 2025",
+                  "page": 1,
+                  "raw_value": "February 02, 2025",
+                  "value": "2025-02-02"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0002",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0002",
+                  "value": "Synthetic Patient 0002"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99203",
+                  "page": 1,
+                  "raw_value": "99203",
+                  "value": "99203"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order - request"
+            }
+          ],
+          "path": "synthetic_packets/case-0002/service_order.pdf",
+          "sha256": "48fc2d9f3c2058b0e64e8becc32c3bf44dbd777881af11174dd07738d02df3ec"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1998-02-01",
+        "diagnosis_code": "M25.50",
+        "member_id": "SYN5063370002",
+        "order_date": "2025-02-02",
+        "patient_name": "Synthetic Patient 0002",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99203",
+        "referring_provider": "Synthetic Provider 02",
+        "requested_service": "Orthopedics consultation",
+        "signature": "Synthetic Provider 02"
+      },
+      "expected_findings": [],
+      "patient_id": "synthetic-person-731-0002",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-002"
+      ],
+      "split": "train",
+      "template_family": "family-2"
+    },
+    {
+      "bucket": "missing",
+      "case_id": "case-0003",
+      "case_key": "case-0003",
+      "documents": [
+        {
+          "document_id": "case-0003-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1984-02-22",
+                  "page": 1,
+                  "raw_value": "1984-02-22",
+                  "value": "1984-02-22"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Policy member ID: SYN8976260003",
+                  "page": 1,
+                  "raw_value": "SYN8976260003",
+                  "value": "SYN8976260003"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-03",
+                  "page": 1,
+                  "raw_value": "2025-02-03",
+                  "value": "2025-02-03"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0003",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0003",
+                  "value": "Synthetic Patient 0003"
+                },
+                "payer": {
+                  "evidence_quote": "Insurer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure: 99204",
+                  "page": 1,
+                  "raw_value": "99204",
+                  "value": "99204"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Ordering provider: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                },
+                "requested_service": {
+                  "evidence_quote": "Referral for: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Specialty referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0003/referral_form.pdf",
+          "sha256": "5c78bdcf426b206b6a9d9a6cd3d19d24e45c01d8221a5fd738bafd1d6d763454"
+        },
+        {
+          "document_id": "case-0003-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1984-02-22",
+                  "page": 1,
+                  "raw_value": "1984-02-22",
+                  "value": "1984-02-22"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Policy member ID: SYN8976260003",
+                  "page": 1,
+                  "raw_value": "SYN8976260003",
+                  "value": "SYN8976260003"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0003",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0003",
+                  "value": "Synthetic Patient 0003"
+                },
+                "payer": {
+                  "evidence_quote": "Insurer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Ordering provider: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                },
+                "requested_service": {
+                  "evidence_quote": "Referral for: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Visit clinical note"
+            }
+          ],
+          "path": "synthetic_packets/case-0003/clinical_note.pdf",
+          "sha256": "c20aa606b02d6b0263770c27c3cf13861b8d5c617f69b41962b1d745b5bf42ed"
+        },
+        {
+          "document_id": "case-0003-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1984-02-22",
+                  "page": 1,
+                  "raw_value": "1984-02-22",
+                  "value": "1984-02-22"
+                },
+                "member_id": {
+                  "evidence_quote": "Policy member ID: SYN8976260003",
+                  "page": 1,
+                  "raw_value": "SYN8976260003",
+                  "value": "SYN8976260003"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0003",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0003",
+                  "value": "Synthetic Patient 0003"
+                },
+                "payer": {
+                  "evidence_quote": "Insurer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card - member record"
+            }
+          ],
+          "path": "synthetic_packets/case-0003/insurance_card.pdf",
+          "sha256": "742fd7289b3ccabc79ecdbe428670e0d95bf628af0ef3677014c005a1609ebde"
+        },
+        {
+          "document_id": "case-0003-lab_report",
+          "document_type": "lab_report",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "lab_report"
+          ],
+          "pages": [
+            {
+              "document_type": "lab_report",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1984-02-22",
+                  "page": 1,
+                  "raw_value": "1984-02-22",
+                  "value": "1984-02-22"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0003",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0003",
+                  "value": "Synthetic Patient 0003"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Ordering provider: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Laboratory lab report"
+            }
+          ],
+          "path": "synthetic_packets/case-0003/lab_report.pdf",
+          "sha256": "c174b6c70d29725359e1a569bc5d34a68592fd8b3b1dc11067947b447a857770"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1984-02-22",
+        "diagnosis_code": "R51.9",
+        "member_id": "SYN8976260003",
+        "order_date": "2025-02-03",
+        "patient_name": "Synthetic Patient 0003",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99204",
+        "referring_provider": "Synthetic Provider 03",
+        "requested_service": "Neurology consultation",
+        "signature": "Synthetic Provider 03"
+      },
+      "expected_findings": [
+        {
+          "document_type": "service_order",
+          "field": null,
+          "type": "missing_document"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0003",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-003"
+      ],
+      "split": "train",
+      "template_family": "family-3"
+    },
+    {
+      "bucket": "conflict",
+      "case_id": "case-0004",
+      "case_key": "case-0004",
+      "documents": [
+        {
+          "document_id": "case-0004-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 19, 1986",
+                  "page": 1,
+                  "raw_value": "July 19, 1986",
+                  "value": "1986-07-19"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN3773860004",
+                  "page": 1,
+                  "raw_value": "SYN3773860004",
+                  "value": "SYN3773860004"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 04, 2025",
+                  "page": 1,
+                  "raw_value": "February 04, 2025",
+                  "value": "2025-02-04"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0004",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0004",
+                  "value": "Synthetic Patient 0004"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 04",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 04",
+                  "value": "Synthetic Provider 04"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 04",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 04",
+                  "value": "Synthetic Provider 04"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form - intake"
+            }
+          ],
+          "path": "synthetic_packets/case-0004/referral_form.pdf",
+          "sha256": "429ce626a7aa237c0d4d417c80ced72cced55bf8db47e40de65b1f4998165157"
+        },
+        {
+          "document_id": "case-0004-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 19, 1986",
+                  "page": 1,
+                  "raw_value": "July 19, 1986",
+                  "value": "1986-07-19"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN3773860004",
+                  "page": 1,
+                  "raw_value": "SYN3773860004",
+                  "value": "SYN3773860004"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0004",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0004",
+                  "value": "Synthetic Patient 0004"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 04",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 04",
+                  "value": "Synthetic Provider 04"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Clinical note - encounter"
+            }
+          ],
+          "path": "synthetic_packets/case-0004/clinical_note.pdf",
+          "sha256": "f68967d33afb39509430b2d4f8245d77244a49baa2b7373250486425cd87352c"
+        },
+        {
+          "document_id": "case-0004-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 19, 1986",
+                  "page": 1,
+                  "raw_value": "July 19, 1986",
+                  "value": "1986-07-19"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN3773860004X",
+                  "page": 1,
+                  "raw_value": "SYN3773860004X",
+                  "value": "SYN3773860004X"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0004",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0004",
+                  "value": "Synthetic Patient 0004"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card - enrollment"
+            }
+          ],
+          "path": "synthetic_packets/case-0004/insurance_card.pdf",
+          "sha256": "c9bfa81475b0bd6aff884895a9e25560f84c8deb1b9db3b61dd3614640079910"
+        },
+        {
+          "document_id": "case-0004-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 19, 1986",
+                  "page": 1,
+                  "raw_value": "July 19, 1986",
+                  "value": "1986-07-19"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN3773860004",
+                  "page": 1,
+                  "raw_value": "SYN3773860004",
+                  "value": "SYN3773860004"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 04, 2025",
+                  "page": 1,
+                  "raw_value": "February 04, 2025",
+                  "value": "2025-02-04"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0004",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0004",
+                  "value": "Synthetic Patient 0004"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 04",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 04",
+                  "value": "Synthetic Provider 04"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 04",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 04",
+                  "value": "Synthetic Provider 04"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order - authorization record"
+            }
+          ],
+          "path": "synthetic_packets/case-0004/service_order.pdf",
+          "sha256": "a5fac9c4fea999546c40f2fc58381b50182f064e59f084c55c84613a36b6c108"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1986-07-19",
+        "diagnosis_code": "R69",
+        "member_id": "SYN3773860004",
+        "order_date": "2025-02-04",
+        "patient_name": "Synthetic Patient 0004",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99202",
+        "referring_provider": "Synthetic Provider 04",
+        "requested_service": "Cardiology consultation",
+        "signature": "Synthetic Provider 04"
+      },
+      "expected_findings": [
+        {
+          "document_type": "insurance_card",
+          "field": "member_id",
+          "type": "field_conflict"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0004",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-001"
+      ],
+      "split": "dev",
+      "template_family": "family-4"
+    },
+    {
+      "bucket": "low_quality",
+      "case_id": "case-0005",
+      "case_key": "case-0005",
+      "documents": [
+        {
+          "document_id": "case-0005-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-09-09",
+                  "page": 1,
+                  "raw_value": "1986-09-09",
+                  "value": "1986-09-09"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3908520005",
+                  "page": 1,
+                  "raw_value": "SYN3908520005",
+                  "value": "SYN3908520005"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 03/04/2025",
+                  "page": 1,
+                  "possible_values": [
+                    "2025-03-04",
+                    "2025-04-03"
+                  ],
+                  "raw_value": "03/04/2025",
+                  "value": null
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0005",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0005",
+                  "value": "Synthetic Patient 0005"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99203",
+                  "page": 1,
+                  "raw_value": "99203",
+                  "value": "99203"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 05",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 05",
+                  "value": "Synthetic Provider 05"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 05",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 05",
+                  "value": "Synthetic Provider 05"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form - routing"
+            }
+          ],
+          "path": "synthetic_packets/case-0005/referral_form.pdf",
+          "sha256": "a58c5c14b8bd97f9aee6d7ddfac501a0ab6e762ff9fe41d61aaace5eb5e9f8a9"
+        },
+        {
+          "document_id": "case-0005-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-09-09",
+                  "page": 1,
+                  "raw_value": "1986-09-09",
+                  "value": "1986-09-09"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3908520005",
+                  "page": 1,
+                  "raw_value": "SYN3908520005",
+                  "value": "SYN3908520005"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0005",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0005",
+                  "value": "Synthetic Patient 0005"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 05",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 05",
+                  "value": "Synthetic Provider 05"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                }
+              },
+              "page": 1,
+              "quality": "scan",
+              "text_extractable": false,
+              "title": "Clinical note - referral context"
+            }
+          ],
+          "path": "synthetic_packets/case-0005/clinical_note.png",
+          "sha256": "7dd7f161a2b1b39b156329adb942459b6aadd40f93e263d0dffee497b4bb2983"
+        },
+        {
+          "document_id": "case-0005-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-09-09",
+                  "page": 1,
+                  "raw_value": "1986-09-09",
+                  "value": "1986-09-09"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3908520005",
+                  "page": 1,
+                  "raw_value": "SYN3908520005",
+                  "value": "SYN3908520005"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0005",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0005",
+                  "value": "Synthetic Patient 0005"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card - subscriber"
+            }
+          ],
+          "path": "synthetic_packets/case-0005/insurance_card.pdf",
+          "sha256": "7e81baae2d53f7ed696ece78df38248e0afa41ea3a7528e9cd36ccc762abc642"
+        },
+        {
+          "document_id": "case-0005-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-09-09",
+                  "page": 1,
+                  "raw_value": "1986-09-09",
+                  "value": "1986-09-09"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3908520005",
+                  "page": 1,
+                  "raw_value": "SYN3908520005",
+                  "value": "SYN3908520005"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 03/04/2025",
+                  "page": 1,
+                  "possible_values": [
+                    "2025-03-04",
+                    "2025-04-03"
+                  ],
+                  "raw_value": "03/04/2025",
+                  "value": null
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0005",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0005",
+                  "value": "Synthetic Patient 0005"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99203",
+                  "page": 1,
+                  "raw_value": "99203",
+                  "value": "99203"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 05",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 05",
+                  "value": "Synthetic Provider 05"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 05",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 05",
+                  "value": "Synthetic Provider 05"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order - scheduling"
+            }
+          ],
+          "path": "synthetic_packets/case-0005/service_order.pdf",
+          "sha256": "82ff165a0ad7954520b12e25d1a3caf86857b0cf9bcf7411ed2cff0c257c9f63"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1986-09-09",
+        "diagnosis_code": "M25.50",
+        "member_id": "SYN3908520005",
+        "order_date": null,
+        "patient_name": "Synthetic Patient 0005",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99203",
+        "referring_provider": "Synthetic Provider 05",
+        "requested_service": "Orthopedics consultation",
+        "signature": "Synthetic Provider 05"
+      },
+      "expected_findings": [
+        {
+          "field": "order_date",
+          "type": "ambiguous_date"
+        },
+        {
+          "document_type": "clinical_note",
+          "field": null,
+          "type": "low_quality_document"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0005",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-002"
+      ],
+      "split": "test",
+      "template_family": "family-5"
+    },
+    {
+      "bucket": "clean",
+      "case_id": "case-0006",
+      "case_key": "case-0006",
+      "documents": [
+        {
+          "document_id": "case-0006-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1994-02-21",
+                  "page": 1,
+                  "raw_value": "1994-02-21",
+                  "value": "1994-02-21"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN5214610006",
+                  "page": 1,
+                  "raw_value": "SYN5214610006",
+                  "value": "SYN5214610006"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-06",
+                  "page": 1,
+                  "raw_value": "2025-02-06",
+                  "value": "2025-02-06"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0006",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0006",
+                  "value": "Synthetic Patient 0006"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99204",
+                  "page": 1,
+                  "raw_value": "99204",
+                  "value": "99204"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 06",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 06",
+                  "value": "Synthetic Provider 06"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 06",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 06",
+                  "value": "Synthetic Provider 06"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0006/referral_form.pdf",
+          "sha256": "273fe29337c7fe01c6387c7bda9490f452e78ebac843806ecd5f8398e4ae20c0"
+        },
+        {
+          "document_id": "case-0006-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1994-02-21",
+                  "page": 1,
+                  "raw_value": "1994-02-21",
+                  "value": "1994-02-21"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN5214610006",
+                  "page": 1,
+                  "raw_value": "SYN5214610006",
+                  "value": "SYN5214610006"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0006",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0006",
+                  "value": "Synthetic Patient 0006"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 06",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 06",
+                  "value": "Synthetic Provider 06"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Clinical note"
+            }
+          ],
+          "path": "synthetic_packets/case-0006/clinical_note.pdf",
+          "sha256": "95b47982e44abfbe89e4659a427eed903f10531faf4524d2ab4738dd9f583568"
+        },
+        {
+          "document_id": "case-0006-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1994-02-21",
+                  "page": 1,
+                  "raw_value": "1994-02-21",
+                  "value": "1994-02-21"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN5214610006",
+                  "page": 1,
+                  "raw_value": "SYN5214610006",
+                  "value": "SYN5214610006"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0006",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0006",
+                  "value": "Synthetic Patient 0006"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card"
+            }
+          ],
+          "path": "synthetic_packets/case-0006/insurance_card.pdf",
+          "sha256": "0b63d42b9a2f0dbfcf1a692b00ada0c3c3648d0e7fe52d03dad4f7178f8c37b9"
+        },
+        {
+          "document_id": "case-0006-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1994-02-21",
+                  "page": 1,
+                  "raw_value": "1994-02-21",
+                  "value": "1994-02-21"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN5214610006",
+                  "page": 1,
+                  "raw_value": "SYN5214610006",
+                  "value": "SYN5214610006"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-06",
+                  "page": 1,
+                  "raw_value": "2025-02-06",
+                  "value": "2025-02-06"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0006",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0006",
+                  "value": "Synthetic Patient 0006"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99204",
+                  "page": 1,
+                  "raw_value": "99204",
+                  "value": "99204"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 06",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 06",
+                  "value": "Synthetic Provider 06"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 06",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 06",
+                  "value": "Synthetic Provider 06"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order"
+            }
+          ],
+          "path": "synthetic_packets/case-0006/service_order.pdf",
+          "sha256": "e1519010ad2a6ad2caaa2d251186bd639fd51804350e943322a229c6d915da98"
+        },
+        {
+          "document_id": "case-0006-lab_report",
+          "document_type": "lab_report",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "lab_report"
+          ],
+          "pages": [
+            {
+              "document_type": "lab_report",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1994-02-21",
+                  "page": 1,
+                  "raw_value": "1994-02-21",
+                  "value": "1994-02-21"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0006",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0006",
+                  "value": "Synthetic Patient 0006"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 06",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 06",
+                  "value": "Synthetic Provider 06"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Lab report"
+            }
+          ],
+          "path": "synthetic_packets/case-0006/lab_report.pdf",
+          "sha256": "88596b43e6e95446ff9cb479599ed387ba3a18b94e08074df1ec90fc98670503"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1994-02-21",
+        "diagnosis_code": "R51.9",
+        "member_id": "SYN5214610006",
+        "order_date": "2025-02-06",
+        "patient_name": "Synthetic Patient 0006",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99204",
+        "referring_provider": "Synthetic Provider 06",
+        "requested_service": "Neurology consultation",
+        "signature": "Synthetic Provider 06"
+      },
+      "expected_findings": [],
+      "patient_id": "synthetic-person-731-0006",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-003"
+      ],
+      "split": "train",
+      "template_family": "family-1"
+    },
+    {
+      "bucket": "clean",
+      "case_id": "case-0007",
+      "case_key": "case-0007",
+      "documents": [
+        {
+          "document_id": "case-0007-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: August 27, 1970",
+                  "page": 1,
+                  "raw_value": "August 27, 1970",
+                  "value": "1970-08-27"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3218200007",
+                  "page": 1,
+                  "raw_value": "SYN3218200007",
+                  "value": "SYN3218200007"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 07, 2025",
+                  "page": 1,
+                  "raw_value": "February 07, 2025",
+                  "value": "2025-02-07"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0007",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0007",
+                  "value": "Synthetic Patient 0007"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 07",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 07",
+                  "value": "Synthetic Provider 07"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 07",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 07",
+                  "value": "Synthetic Provider 07"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Patient referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0007/referral_form.pdf",
+          "sha256": "f0a9ca9d497f495e8876563d1f32d8c1d5adc6373bc77d0ceeb30065849cc54e"
+        },
+        {
+          "document_id": "case-0007-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: August 27, 1970",
+                  "page": 1,
+                  "raw_value": "August 27, 1970",
+                  "value": "1970-08-27"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3218200007",
+                  "page": 1,
+                  "raw_value": "SYN3218200007",
+                  "value": "SYN3218200007"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0007",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0007",
+                  "value": "Synthetic Patient 0007"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 07",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 07",
+                  "value": "Synthetic Provider 07"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Clinical note - summary"
+            }
+          ],
+          "path": "synthetic_packets/case-0007/clinical_note.pdf",
+          "sha256": "582171cd7e5e632d2c251f752e2da5d514c78b3a40637655418e520994ec6d28"
+        },
+        {
+          "document_id": "case-0007-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "DOB: August 27, 1970",
+                  "page": 1,
+                  "raw_value": "August 27, 1970",
+                  "value": "1970-08-27"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3218200007",
+                  "page": 1,
+                  "raw_value": "SYN3218200007",
+                  "value": "SYN3218200007"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0007",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0007",
+                  "value": "Synthetic Patient 0007"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Health plan insurance card"
+            }
+          ],
+          "path": "synthetic_packets/case-0007/insurance_card.pdf",
+          "sha256": "ad4e19b98d046b8db17f7ba0bad31395cd1ff91df40d9a28eb681e5f767c9694"
+        },
+        {
+          "document_id": "case-0007-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: August 27, 1970",
+                  "page": 1,
+                  "raw_value": "August 27, 1970",
+                  "value": "1970-08-27"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN3218200007",
+                  "page": 1,
+                  "raw_value": "SYN3218200007",
+                  "value": "SYN3218200007"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 07, 2025",
+                  "page": 1,
+                  "raw_value": "February 07, 2025",
+                  "value": "2025-02-07"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0007",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0007",
+                  "value": "Synthetic Patient 0007"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 07",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 07",
+                  "value": "Synthetic Provider 07"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 07",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 07",
+                  "value": "Synthetic Provider 07"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order - request"
+            }
+          ],
+          "path": "synthetic_packets/case-0007/service_order.pdf",
+          "sha256": "1de9391a5f4fdb095f02790f931cedec4899c4badf7b94a7807ef0b66982cb21"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1970-08-27",
+        "diagnosis_code": "R69",
+        "member_id": "SYN3218200007",
+        "order_date": "2025-02-07",
+        "patient_name": "Synthetic Patient 0007",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99202",
+        "referring_provider": "Synthetic Provider 07",
+        "requested_service": "Cardiology consultation",
+        "signature": "Synthetic Provider 07"
+      },
+      "expected_findings": [],
+      "patient_id": "synthetic-person-731-0007",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-001"
+      ],
+      "split": "train",
+      "template_family": "family-2"
+    },
+    {
+      "bucket": "missing",
+      "case_id": "case-0008",
+      "case_key": "case-0008",
+      "documents": [
+        {
+          "document_id": "case-0008-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1978-06-15",
+                  "page": 1,
+                  "raw_value": "1978-06-15",
+                  "value": "1978-06-15"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Policy member ID: SYN8053760008",
+                  "page": 1,
+                  "raw_value": "SYN8053760008",
+                  "value": "SYN8053760008"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-08",
+                  "page": 1,
+                  "raw_value": "2025-02-08",
+                  "value": "2025-02-08"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0008",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0008",
+                  "value": "Synthetic Patient 0008"
+                },
+                "payer": {
+                  "evidence_quote": "Insurer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure: 99203",
+                  "page": 1,
+                  "raw_value": "99203",
+                  "value": "99203"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Ordering provider: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                },
+                "requested_service": {
+                  "evidence_quote": "Referral for: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Specialty referral form"
+            }
+          ],
+          "path": "synthetic_packets/case-0008/referral_form.pdf",
+          "sha256": "5aea958bb233499c72a5a2fe063402e9109c32fcec0a6b15a7d0ddfc9ab3aed8"
+        },
+        {
+          "document_id": "case-0008-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1978-06-15",
+                  "page": 1,
+                  "raw_value": "1978-06-15",
+                  "value": "1978-06-15"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis: M25.50",
+                  "page": 1,
+                  "raw_value": "M25.50",
+                  "value": "M25.50"
+                },
+                "member_id": {
+                  "evidence_quote": "Policy member ID: SYN8053760008",
+                  "page": 1,
+                  "raw_value": "SYN8053760008",
+                  "value": "SYN8053760008"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0008",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0008",
+                  "value": "Synthetic Patient 0008"
+                },
+                "payer": {
+                  "evidence_quote": "Insurer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Ordering provider: Synthetic Provider 01",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 01",
+                  "value": "Synthetic Provider 01"
+                },
+                "requested_service": {
+                  "evidence_quote": "Referral for: Orthopedics consultation",
+                  "page": 1,
+                  "raw_value": "Orthopedics consultation",
+                  "value": "Orthopedics consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Visit clinical note"
+            }
+          ],
+          "path": "synthetic_packets/case-0008/clinical_note.pdf",
+          "sha256": "034d9a92fa15010c8dbc07df4cd28d7a03e3d2bb296d413f8ad75e0d0206dcdd"
+        },
+        {
+          "document_id": "case-0008-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Birth date: 1978-06-15",
+                  "page": 1,
+                  "raw_value": "1978-06-15",
+                  "value": "1978-06-15"
+                },
+                "member_id": {
+                  "evidence_quote": "Policy member ID: SYN8053760008",
+                  "page": 1,
+                  "raw_value": "SYN8053760008",
+                  "value": "SYN8053760008"
+                },
+                "patient_name": {
+                  "evidence_quote": "Name: Synthetic Patient 0008",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0008",
+                  "value": "Synthetic Patient 0008"
+                },
+                "payer": {
+                  "evidence_quote": "Insurer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card - member record"
+            }
+          ],
+          "path": "synthetic_packets/case-0008/insurance_card.pdf",
+          "sha256": "9a4f9534764abaf775be96a45163c4c90fe94682557f51468427985c31b2c0bb"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1978-06-15",
+        "diagnosis_code": "M25.50",
+        "member_id": "SYN8053760008",
+        "order_date": "2025-02-08",
+        "patient_name": "Synthetic Patient 0008",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99203",
+        "referring_provider": "Synthetic Provider 01",
+        "requested_service": "Orthopedics consultation",
+        "signature": "Synthetic Provider 01"
+      },
+      "expected_findings": [
+        {
+          "document_type": "service_order",
+          "field": null,
+          "type": "missing_document"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0008",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-002"
+      ],
+      "split": "train",
+      "template_family": "family-3"
+    },
+    {
+      "bucket": "conflict",
+      "case_id": "case-0009",
+      "case_key": "case-0009",
+      "documents": [
+        {
+          "document_id": "case-0009-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 09, 1994",
+                  "page": 1,
+                  "raw_value": "July 09, 1994",
+                  "value": "1994-07-09"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN9361600009",
+                  "page": 1,
+                  "raw_value": "SYN9361600009",
+                  "value": "SYN9361600009"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 09, 2025",
+                  "page": 1,
+                  "raw_value": "February 09, 2025",
+                  "value": "2025-02-09"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0009",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0009",
+                  "value": "Synthetic Patient 0009"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99204",
+                  "page": 1,
+                  "raw_value": "99204",
+                  "value": "99204"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form - intake"
+            }
+          ],
+          "path": "synthetic_packets/case-0009/referral_form.pdf",
+          "sha256": "b1f1f7d00efcd4bbde25af51faf24b22838e55ad35fc4bcb67bf8266f2dc0762"
+        },
+        {
+          "document_id": "case-0009-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 09, 1994",
+                  "page": 1,
+                  "raw_value": "July 09, 1994",
+                  "value": "1994-07-09"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN9361600009",
+                  "page": 1,
+                  "raw_value": "SYN9361600009",
+                  "value": "SYN9361600009"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0009",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0009",
+                  "value": "Synthetic Patient 0009"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Clinical note - encounter"
+            }
+          ],
+          "path": "synthetic_packets/case-0009/clinical_note.pdf",
+          "sha256": "d18e0190ab51a8f23f78cf6d1323b83cd5543d6dcd1268ac00a2e6ead74b644d"
+        },
+        {
+          "document_id": "case-0009-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 09, 1994",
+                  "page": 1,
+                  "raw_value": "July 09, 1994",
+                  "value": "1994-07-09"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN9361600009X",
+                  "page": 1,
+                  "raw_value": "SYN9361600009X",
+                  "value": "SYN9361600009X"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0009",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0009",
+                  "value": "Synthetic Patient 0009"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card - enrollment"
+            }
+          ],
+          "path": "synthetic_packets/case-0009/insurance_card.pdf",
+          "sha256": "f0474132c89483fd50604fb8f08aac7878f20c56487aa4b97dc074507ae039fc"
+        },
+        {
+          "document_id": "case-0009-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Reason for referral: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 09, 1994",
+                  "page": 1,
+                  "raw_value": "July 09, 1994",
+                  "value": "1994-07-09"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "ICD-10: R51.9",
+                  "page": 1,
+                  "raw_value": "R51.9",
+                  "value": "R51.9"
+                },
+                "member_id": {
+                  "evidence_quote": "Member ID: SYN9361600009",
+                  "page": 1,
+                  "raw_value": "SYN9361600009",
+                  "value": "SYN9361600009"
+                },
+                "order_date": {
+                  "evidence_quote": "Date ordered: February 09, 2025",
+                  "page": 1,
+                  "raw_value": "February 09, 2025",
+                  "value": "2025-02-09"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0009",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0009",
+                  "value": "Synthetic Patient 0009"
+                },
+                "payer": {
+                  "evidence_quote": "Payer: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "Procedure code: 99204",
+                  "page": 1,
+                  "raw_value": "99204",
+                  "value": "99204"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                },
+                "requested_service": {
+                  "evidence_quote": "Service: Neurology consultation",
+                  "page": 1,
+                  "raw_value": "Neurology consultation",
+                  "value": "Neurology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signed by: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order - authorization record"
+            }
+          ],
+          "path": "synthetic_packets/case-0009/service_order.pdf",
+          "sha256": "956a47674f80108339f8a625724ff270ce0a06832d8cdde5b2efc2ff4df31876"
+        },
+        {
+          "document_id": "case-0009-lab_report",
+          "document_type": "lab_report",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "lab_report"
+          ],
+          "pages": [
+            {
+              "document_type": "lab_report",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "DOB: July 09, 1994",
+                  "page": 1,
+                  "raw_value": "July 09, 1994",
+                  "value": "1994-07-09"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient name: Synthetic Patient 0009",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0009",
+                  "value": "Synthetic Patient 0009"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Provider: Synthetic Provider 02",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 02",
+                  "value": "Synthetic Provider 02"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Lab report - record"
+            }
+          ],
+          "path": "synthetic_packets/case-0009/lab_report.pdf",
+          "sha256": "a8effea1c513e3c2b107a7e110192c209a80f049895baf64d5f19810cd2f6afb"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1994-07-09",
+        "diagnosis_code": "R51.9",
+        "member_id": "SYN9361600009",
+        "order_date": "2025-02-09",
+        "patient_name": "Synthetic Patient 0009",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99204",
+        "referring_provider": "Synthetic Provider 02",
+        "requested_service": "Neurology consultation",
+        "signature": "Synthetic Provider 02"
+      },
+      "expected_findings": [
+        {
+          "document_type": "insurance_card",
+          "field": "member_id",
+          "type": "field_conflict"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0009",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-003"
+      ],
+      "split": "dev",
+      "template_family": "family-4"
+    },
+    {
+      "bucket": "low_quality",
+      "case_id": "case-0010",
+      "case_key": "case-0010",
+      "documents": [
+        {
+          "document_id": "case-0010-referral_form",
+          "document_type": "referral_form",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "referral_form"
+          ],
+          "pages": [
+            {
+              "document_type": "referral_form",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-10-28",
+                  "page": 1,
+                  "raw_value": "1986-10-28",
+                  "value": "1986-10-28"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN2266540010",
+                  "page": 1,
+                  "raw_value": "SYN2266540010",
+                  "value": "SYN2266540010"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-10",
+                  "page": 1,
+                  "raw_value": "2025-02-10",
+                  "value": "2025-02-10"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0010",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0010",
+                  "value": "Synthetic Patient 0010"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Referral form - routing"
+            }
+          ],
+          "path": "synthetic_packets/case-0010/referral_form.pdf",
+          "sha256": "09e728d482d00c855b9a6ed1a23068184032e6163a6660d43d1496b2d42a47ed"
+        },
+        {
+          "document_id": "case-0010-clinical_note",
+          "document_type": "clinical_note",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "clinical_note"
+          ],
+          "pages": [
+            {
+              "document_type": "clinical_note",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-10-28",
+                  "page": 1,
+                  "raw_value": "1986-10-28",
+                  "value": "1986-10-28"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN2266540010",
+                  "page": 1,
+                  "raw_value": "SYN2266540010",
+                  "value": "SYN2266540010"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0010",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0010",
+                  "value": "Synthetic Patient 0010"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                }
+              },
+              "page": 1,
+              "quality": "unreadable",
+              "text_extractable": false,
+              "title": "Clinical note - referral context"
+            }
+          ],
+          "path": "synthetic_packets/case-0010/clinical_note.pdf",
+          "sha256": "37c1aad1035ba8349e8ab22c2d0eccf126df41e4a3d3d98fc08d773463df02c0"
+        },
+        {
+          "document_id": "case-0010-insurance_card",
+          "document_type": "insurance_card",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "insurance_card"
+          ],
+          "pages": [
+            {
+              "document_type": "insurance_card",
+              "fields": {
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-10-28",
+                  "page": 1,
+                  "raw_value": "1986-10-28",
+                  "value": "1986-10-28"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN2266540010",
+                  "page": 1,
+                  "raw_value": "SYN2266540010",
+                  "value": "SYN2266540010"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0010",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0010",
+                  "value": "Synthetic Patient 0010"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Insurance card - subscriber"
+            }
+          ],
+          "path": "synthetic_packets/case-0010/insurance_card.pdf",
+          "sha256": "30e87ee18814508e884687414468dcad003621f38b4c31346f405d04c05a43eb"
+        },
+        {
+          "document_id": "case-0010-service_order",
+          "document_type": "service_order",
+          "duplicate_of": null,
+          "expected_document_types": [
+            "service_order"
+          ],
+          "pages": [
+            {
+              "document_type": "service_order",
+              "fields": {
+                "clinical_indication": {
+                  "evidence_quote": "Clinical indication: Fictional administrative routing exercise",
+                  "page": 1,
+                  "raw_value": "Fictional administrative routing exercise",
+                  "value": "Fictional administrative routing exercise"
+                },
+                "date_of_birth": {
+                  "evidence_quote": "Date of birth: 1986-10-28",
+                  "page": 1,
+                  "raw_value": "1986-10-28",
+                  "value": "1986-10-28"
+                },
+                "diagnosis_code": {
+                  "evidence_quote": "Diagnosis code: R69",
+                  "page": 1,
+                  "raw_value": "R69",
+                  "value": "R69"
+                },
+                "member_id": {
+                  "evidence_quote": "Subscriber ID: SYN2266540010",
+                  "page": 1,
+                  "raw_value": "SYN2266540010",
+                  "value": "SYN2266540010"
+                },
+                "order_date": {
+                  "evidence_quote": "Order date: 2025-02-10",
+                  "page": 1,
+                  "raw_value": "2025-02-10",
+                  "value": "2025-02-10"
+                },
+                "patient_name": {
+                  "evidence_quote": "Patient: Synthetic Patient 0010",
+                  "page": 1,
+                  "raw_value": "Synthetic Patient 0010",
+                  "value": "Synthetic Patient 0010"
+                },
+                "payer": {
+                  "evidence_quote": "Health plan: Synthetic Horizon Health",
+                  "page": 1,
+                  "raw_value": "Synthetic Horizon Health",
+                  "value": "Synthetic Horizon Health"
+                },
+                "procedure_code": {
+                  "evidence_quote": "CPT: 99202",
+                  "page": 1,
+                  "raw_value": "99202",
+                  "value": "99202"
+                },
+                "referring_provider": {
+                  "evidence_quote": "Referring provider: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                },
+                "requested_service": {
+                  "evidence_quote": "Requested service: Cardiology consultation",
+                  "page": 1,
+                  "raw_value": "Cardiology consultation",
+                  "value": "Cardiology consultation"
+                },
+                "signature": {
+                  "evidence_quote": "Signature: Synthetic Provider 03",
+                  "page": 1,
+                  "raw_value": "Synthetic Provider 03",
+                  "value": "Synthetic Provider 03"
+                }
+              },
+              "page": 1,
+              "quality": "readable",
+              "text_extractable": true,
+              "title": "Service order - scheduling"
+            }
+          ],
+          "path": "synthetic_packets/case-0010/service_order.pdf",
+          "sha256": "044b5c1565b56828981e1ac229ef9d30bb5854e3f6113c2f821c7815e6085b90"
+        }
+      ],
+      "expected_fields": {
+        "clinical_indication": "Fictional administrative routing exercise",
+        "date_of_birth": "1986-10-28",
+        "diagnosis_code": "R69",
+        "member_id": "SYN2266540010",
+        "order_date": "2025-02-10",
+        "patient_name": "Synthetic Patient 0010",
+        "payer": "Synthetic Horizon Health",
+        "procedure_code": "99202",
+        "referring_provider": "Synthetic Provider 03",
+        "requested_service": "Cardiology consultation",
+        "signature": "Synthetic Provider 03"
+      },
+      "expected_findings": [
+        {
+          "document_type": "clinical_note",
+          "field": null,
+          "type": "unreadable_document"
+        }
+      ],
+      "patient_id": "synthetic-person-731-0010",
+      "relevant_policy_ids": [
+        "SYN-ADMIN-001"
+      ],
+      "split": "test",
+      "template_family": "family-5"
+    }
+  ],
+  "count": 10,
+  "dataset_hash": "00212a17adc8fc980e000a97464ac10a3584e350699fa06ba86099e74721301a",
+  "files": {
+    "synthetic_packets/case-0001/clinical_note.pdf": "5e0efe68b4ddce0546fc218f26508729a8fc5fc4b3656c08a9f1f9ef731c5264",
+    "synthetic_packets/case-0001/insurance_card.pdf": "f25fa7777f7414d509f066b15e759c932111aaff700e2960786259da42622988",
+    "synthetic_packets/case-0001/referral_copy.pdf": "78c4dc8a765723b811353b2415c6a9d729ea1c03c01b5d8be398a93a7f7e8e34",
+    "synthetic_packets/case-0001/referral_form.pdf": "78c4dc8a765723b811353b2415c6a9d729ea1c03c01b5d8be398a93a7f7e8e34",
+    "synthetic_packets/case-0001/service_order.pdf": "c6bc58b85611894f5b63ce2b0664b8eafafd0c61a9a25b860de04f0ca7fdd49d",
+    "synthetic_packets/case-0002/clinical_note.pdf": "6cc7ad2b947c193eaf4711d5a3636173b85f0febf4720ed35e2a5debd475c766",
+    "synthetic_packets/case-0002/insurance_card.pdf": "6f4bbfc2487a5f3c3d49934ea29b3ba5c73039bd0b313f5d8eb0b17229c550cd",
+    "synthetic_packets/case-0002/referral_form.pdf": "ba76e14b285c928f773397142a55a42ee1d784c8103467048714ed4a127bc81b",
+    "synthetic_packets/case-0002/service_order.pdf": "48fc2d9f3c2058b0e64e8becc32c3bf44dbd777881af11174dd07738d02df3ec",
+    "synthetic_packets/case-0003/clinical_note.pdf": "c20aa606b02d6b0263770c27c3cf13861b8d5c617f69b41962b1d745b5bf42ed",
+    "synthetic_packets/case-0003/insurance_card.pdf": "742fd7289b3ccabc79ecdbe428670e0d95bf628af0ef3677014c005a1609ebde",
+    "synthetic_packets/case-0003/lab_report.pdf": "c174b6c70d29725359e1a569bc5d34a68592fd8b3b1dc11067947b447a857770",
+    "synthetic_packets/case-0003/referral_form.pdf": "5c78bdcf426b206b6a9d9a6cd3d19d24e45c01d8221a5fd738bafd1d6d763454",
+    "synthetic_packets/case-0004/clinical_note.pdf": "f68967d33afb39509430b2d4f8245d77244a49baa2b7373250486425cd87352c",
+    "synthetic_packets/case-0004/insurance_card.pdf": "c9bfa81475b0bd6aff884895a9e25560f84c8deb1b9db3b61dd3614640079910",
+    "synthetic_packets/case-0004/referral_form.pdf": "429ce626a7aa237c0d4d417c80ced72cced55bf8db47e40de65b1f4998165157",
+    "synthetic_packets/case-0004/service_order.pdf": "a5fac9c4fea999546c40f2fc58381b50182f064e59f084c55c84613a36b6c108",
+    "synthetic_packets/case-0005/clinical_note.png": "7dd7f161a2b1b39b156329adb942459b6aadd40f93e263d0dffee497b4bb2983",
+    "synthetic_packets/case-0005/insurance_card.pdf": "7e81baae2d53f7ed696ece78df38248e0afa41ea3a7528e9cd36ccc762abc642",
+    "synthetic_packets/case-0005/referral_form.pdf": "a58c5c14b8bd97f9aee6d7ddfac501a0ab6e762ff9fe41d61aaace5eb5e9f8a9",
+    "synthetic_packets/case-0005/service_order.pdf": "82ff165a0ad7954520b12e25d1a3caf86857b0cf9bcf7411ed2cff0c257c9f63",
+    "synthetic_packets/case-0006/clinical_note.pdf": "95b47982e44abfbe89e4659a427eed903f10531faf4524d2ab4738dd9f583568",
+    "synthetic_packets/case-0006/insurance_card.pdf": "0b63d42b9a2f0dbfcf1a692b00ada0c3c3648d0e7fe52d03dad4f7178f8c37b9",
+    "synthetic_packets/case-0006/lab_report.pdf": "88596b43e6e95446ff9cb479599ed387ba3a18b94e08074df1ec90fc98670503",
+    "synthetic_packets/case-0006/referral_form.pdf": "273fe29337c7fe01c6387c7bda9490f452e78ebac843806ecd5f8398e4ae20c0",
+    "synthetic_packets/case-0006/service_order.pdf": "e1519010ad2a6ad2caaa2d251186bd639fd51804350e943322a229c6d915da98",
+    "synthetic_packets/case-0007/clinical_note.pdf": "582171cd7e5e632d2c251f752e2da5d514c78b3a40637655418e520994ec6d28",
+    "synthetic_packets/case-0007/insurance_card.pdf": "ad4e19b98d046b8db17f7ba0bad31395cd1ff91df40d9a28eb681e5f767c9694",
+    "synthetic_packets/case-0007/referral_form.pdf": "f0a9ca9d497f495e8876563d1f32d8c1d5adc6373bc77d0ceeb30065849cc54e",
+    "synthetic_packets/case-0007/service_order.pdf": "1de9391a5f4fdb095f02790f931cedec4899c4badf7b94a7807ef0b66982cb21",
+    "synthetic_packets/case-0008/clinical_note.pdf": "034d9a92fa15010c8dbc07df4cd28d7a03e3d2bb296d413f8ad75e0d0206dcdd",
+    "synthetic_packets/case-0008/insurance_card.pdf": "9a4f9534764abaf775be96a45163c4c90fe94682557f51468427985c31b2c0bb",
+    "synthetic_packets/case-0008/referral_form.pdf": "5aea958bb233499c72a5a2fe063402e9109c32fcec0a6b15a7d0ddfc9ab3aed8",
+    "synthetic_packets/case-0009/clinical_note.pdf": "d18e0190ab51a8f23f78cf6d1323b83cd5543d6dcd1268ac00a2e6ead74b644d",
+    "synthetic_packets/case-0009/insurance_card.pdf": "f0474132c89483fd50604fb8f08aac7878f20c56487aa4b97dc074507ae039fc",
+    "synthetic_packets/case-0009/lab_report.pdf": "a8effea1c513e3c2b107a7e110192c209a80f049895baf64d5f19810cd2f6afb",
+    "synthetic_packets/case-0009/referral_form.pdf": "b1f1f7d00efcd4bbde25af51faf24b22838e55ad35fc4bcb67bf8266f2dc0762",
+    "synthetic_packets/case-0009/service_order.pdf": "956a47674f80108339f8a625724ff270ce0a06832d8cdde5b2efc2ff4df31876",
+    "synthetic_packets/case-0010/clinical_note.pdf": "37c1aad1035ba8349e8ab22c2d0eccf126df41e4a3d3d98fc08d773463df02c0",
+    "synthetic_packets/case-0010/insurance_card.pdf": "30e87ee18814508e884687414468dcad003621f38b4c31346f405d04c05a43eb",
+    "synthetic_packets/case-0010/referral_form.pdf": "09e728d482d00c855b9a6ed1a23068184032e6163a6660d43d1496b2d42a47ed",
+    "synthetic_packets/case-0010/service_order.pdf": "044b5c1565b56828981e1ac229ef9d30bb5854e3f6113c2f821c7815e6085b90",
+    "synthetic_policies/SYN-ADMIN-001.txt": "02edb1b4d9da4bca0da4dfd95bb88e7ec6a6cb004f29a13fd4d8bc669c388711",
+    "synthetic_policies/SYN-ADMIN-002.txt": "0aba167c242da62bd14c653f0c34a2325dcd5238bf8193d293e60945cc5233c9",
+    "synthetic_policies/SYN-ADMIN-003.txt": "111e6e2d368c84e9750a94075eb9d24fdcae75cebd38009242f336e3e9e4fd9a"
+  },
+  "generator_version": 1,
+  "label_provenance": "Independent authoring values and exact source text; no pipeline outputs.",
+  "notice": "Synthetic demo only",
+  "policies": [
+    {
+      "path": "synthetic_policies/SYN-ADMIN-001.txt",
+      "payer": "Synthetic Horizon Health",
+      "policy_id": "SYN-ADMIN-001",
+      "service": "Cardiology consultation",
+      "version": "1.0"
+    },
+    {
+      "path": "synthetic_policies/SYN-ADMIN-002.txt",
+      "payer": "Synthetic Horizon Health",
+      "policy_id": "SYN-ADMIN-002",
+      "service": "Orthopedics consultation",
+      "version": "1.0"
+    },
+    {
+      "path": "synthetic_policies/SYN-ADMIN-003.txt",
+      "payer": "Synthetic Horizon Health",
+      "policy_id": "SYN-ADMIN-003",
+      "service": "Neurology consultation",
+      "version": "1.0"
+    }
+  ],
+  "schema_version": 1,
+  "seed": 731,
+  "split_strategy": "Patient groups are unique; families 1-3 train, 4 dev, 5 test."
+}

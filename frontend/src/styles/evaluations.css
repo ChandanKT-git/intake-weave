@@ -1,0 +1,42 @@
+/* Hallmark: Dose; scope: app; genre: modern-minimal; signature: frozen comparison with denominators. */
+/* Critique: evidence and measurement gaps precede any interpretation of improvement. */
+/* Hallmark · answered F16 · evaluations inherit selection and scrollbar-color from the global stylesheet. */
+.evaluation-explorer { min-width: 0; }
+.evaluation-explorer h2 { font-size: var(--text-xl); text-wrap: balance; }
+.evaluation-explorer h3 { font-size: var(--text-lg); }
+.evaluation-explorer h4 { font-size: var(--text-md); }
+.evaluation-explorer :is(p, dd, th, td, code, summary, .badge) { overflow-wrap: anywhere; }
+.evaluation-explorer .stack > *, .evaluation-form-grid > * { min-width: 0; }
+.evaluation-form-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-lg); align-items: start; }
+.evaluation-configurations { margin: 0; padding: 0; border: 0; }
+.evaluation-check { display: flex; align-items: center; gap: var(--space-xs); min-height: var(--control-height); cursor: pointer; }
+.evaluation-check input { width: 1.25rem; height: 1.25rem; accent-color: var(--color-accent); }
+.evaluation-check small { display: block; }
+.evaluation-full-width { grid-column: 1 / -1; }
+.evaluation-selection { min-width: 0; }
+.evaluation-divider { padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.evaluation-counts { display: flex; flex-wrap: wrap; gap: var(--space-md) var(--space-lg); margin: 0; }
+.evaluation-counts dt { color: var(--color-muted); font-size: var(--text-sm); }
+.evaluation-counts dd { margin: 0; font-size: var(--text-lg); }
+.evaluation-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: var(--text-sm); }
+.evaluation-table th, .evaluation-table td { padding: var(--space-sm); text-align: left; vertical-align: top; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.evaluation-table th { font-weight: var(--weight-medium); }
+.evaluation-table thead { background: var(--color-paper-2); }
+.evaluation-metric-detail { display: block; margin-top: var(--space-xs); }
+.evaluation-explorer summary { display: flex; align-items: center; gap: var(--space-sm); min-height: var(--control-height); padding-block: var(--space-sm); cursor: pointer; font-size: var(--text-sm); font-weight: var(--weight-medium); }
+.evaluation-explorer summary::before { content: "+"; color: var(--color-muted); flex-shrink: 0; }
+.evaluation-explorer details[open] > summary::before { content: "−"; }
+.evaluation-explorer summary::-webkit-details-marker { display: none; }
+.evaluation-failures { margin: 0; padding: 0; list-style: none; }
+.evaluation-failures > li, .evaluation-case { padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
+@media (max-width: 63rem) {
+  .evaluation-form-grid, .evaluation-layout { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 42rem) {
+  .evaluation-explorer .panel-body { padding: var(--space-md); }
+  .evaluation-table, .evaluation-table tbody, .evaluation-table tr, .evaluation-table th, .evaluation-table td { display: block; width: 100%; }
+  .evaluation-table thead { display: none; }
+  .evaluation-table tr { padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule-strong); }
+  .evaluation-table th, .evaluation-table td { border: 0; }
+  .evaluation-table td::before { content: attr(data-label); display: block; color: var(--color-muted); margin-bottom: var(--space-xs); }
+}

@@ -1,0 +1,40 @@
+/* Hallmark: Dose; scope: app; genre: modern-minimal; signature: version-pinned policy source; imagery: original policy text. */
+/* Critique: explicit provenance takes priority over visual density; long source text remains disclosed. */
+.policy-explorer { min-width: 0; }
+.policy-explorer h2 { font-size: var(--text-xl); }
+.policy-explorer h3 { font-size: var(--text-lg); }
+.policy-explorer h4 { font-size: var(--text-md); }
+.policy-explorer :is(p, dd, h2, h3, h4, code, summary, .badge) { overflow-wrap: anywhere; }
+.policy-explorer .badge { white-space: normal; }
+.policy-explorer .stack > *, .policy-upload-fields > *, .policy-explorer .metadata-grid > * { min-width: 0; }
+.policy-explorer dd { margin-inline-start: 0; }
+.policy-explorer .inline-alert { margin-bottom: 0; }
+.policy-upload { margin-block: var(--space-lg); }
+.policy-upload-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); }
+.policy-explorer summary { display: flex; align-items: center; gap: var(--space-xs); min-height: var(--control-height); padding-block: var(--space-sm); cursor: pointer; font-size: var(--text-sm); font-weight: var(--weight-medium); }
+.policy-explorer summary::before { content: "+"; color: var(--color-muted); flex-shrink: 0; }
+.policy-explorer details[open] > summary::before { content: "−"; }
+.policy-explorer summary::-webkit-details-marker { display: none; }
+.policy-upload > summary { padding: var(--space-md) var(--space-lg); }
+.policy-upload[open] > summary, .policy-divider { border-top: var(--rule-hair) solid var(--color-rule); }
+.policy-upload[open] > summary { border-top: 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.policy-detail { min-width: 0; }
+.policy-id { font-family: var(--font-mono); font-size: var(--text-sm); overflow-wrap: anywhere; }
+.policy-requirements { list-style: none; padding: 0; margin: 0; }
+.policy-requirements > li { padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.policy-requirements > li:first-child { padding-top: var(--space-md); }
+.policy-requirements > li:last-child { padding-bottom: 0; }
+.policy-quote { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; padding: var(--space-sm) var(--space-md); border-left: var(--focus-width) solid var(--color-rule-strong); background: var(--color-paper-2); font-size: var(--text-sm); }
+.policy-selected { padding: var(--space-md); border: var(--rule-hair) solid var(--color-rule-strong); border-radius: var(--radius-input); }
+.policy-source-text pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: var(--space-xs) 0 0; padding: var(--space-md); max-height: 32rem; overflow-y: auto; font-family: var(--font-mono); font-size: var(--text-sm); background: var(--color-paper-2); border-radius: var(--radius-small); }
+.policy-source-text mark { color: var(--color-ink); background: var(--color-paper-3); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 3px; }
+.policy-provenance > dl { padding-block: var(--space-sm); }
+.policy-full-width { grid-column: 1 / -1; }
+@media (max-width: 63rem) {
+  .policy-upload-fields { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+}
+@media (max-width: 42rem) {
+  .policy-explorer .panel-body, .policy-upload > summary { padding: var(--space-md); }
+  .policy-explorer .record-select { padding-inline: var(--space-md); }
+  .policy-selected { padding: var(--space-sm); }
+}

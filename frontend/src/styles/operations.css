@@ -1,0 +1,24 @@
+/* Hallmark · shape: app screen · theme: Dose (by request) · genre: modern-minimal · signature: inspectable processing history · v2.0.0 */
+/* Critique: measured records, explicit unknowns, and a quiet two-column index. */
+.page-header > .button { flex-shrink: 0; white-space: nowrap; }
+.operations-layout { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.8fr); gap: var(--space-lg); align-items: start; }
+.operations-layout > * { min-width: 0; }
+.record-list, .trace-nodes { list-style: none; padding: 0; margin: 0; }
+.record-list li { border-top: var(--rule-hair) solid var(--color-rule); }
+.record-select { display: grid; gap: var(--space-xs); width: 100%; min-height: var(--control-height); text-align: left; padding: var(--space-md) var(--space-lg); border: 0; background: var(--color-transparent); cursor: pointer; overflow-wrap: anywhere; }
+.record-select:hover { background: var(--color-paper-2); }
+.record-select[aria-pressed="true"] { background: var(--color-paper-3); box-shadow: inset 3px 0 var(--color-accent); }
+.record-select .badge { justify-self: start; }
+.record-title { font-weight: var(--weight-medium); }
+.metadata-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); margin: 0; }
+.metadata-grid dt { color: var(--color-muted); font-size: var(--text-sm); }
+.metadata-grid dd { margin: var(--space-2xs) 0 0; }
+.break-text { overflow-wrap: anywhere; }
+.trace-nodes li { border-top: var(--rule-hair) solid var(--color-rule); }
+.trace-nodes summary { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); padding: var(--space-md) var(--space-xs); min-height: var(--control-height); cursor: pointer; }
+.trace-nodes summary::before { content: "+"; color: var(--color-muted); }
+.trace-nodes details[open] > summary::before { content: "−"; }
+.trace-name { flex: 1; min-width: 8rem; }
+.trace-detail { padding: var(--space-md); }
+.json-data { white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-body); font-size: var(--text-sm); background: var(--color-paper-2); padding: var(--space-md); margin: 0; border-radius: var(--radius-small); }
+@media (max-width: 767px) { .operations-layout, .metadata-grid { grid-template-columns: minmax(0, 1fr); } }

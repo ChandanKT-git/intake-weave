@@ -1,0 +1,52 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      INTAKE_DATA_DIR: /var/lib/intake-weave
+      INTAKE_ALLOWED_HOSTS: '["localhost","127.0.0.1","[::1]","api","api:8000"]'
+      INTAKE_ALLOWED_ORIGINS: '${INTAKE_ALLOWED_ORIGINS:-["http://localhost:3000","http://127.0.0.1:3000"]}'
+    volumes:
+      - intake_data:/var/lib/intake-weave
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+  worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["python", "-m", "app.jobs.worker"]
+    environment:
+      INTAKE_DATA_DIR: /var/lib/intake-weave
+    volumes:
+      - intake_data:/var/lib/intake-weave
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        INTAKE_API_ORIGIN: http://api:8000
+    environment:
+      INTAKE_API_ORIGIN: http://api:8000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  intake_data:

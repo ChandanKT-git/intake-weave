@@ -1,0 +1,16 @@
+.git
+.env
+var/
+.hallmark/
+brag-output*/
+backend/.venv/
+backend/.pytest_cache/
+backend/.ruff_cache/
+.ruff_cache/
+**/__pycache__/
+**/*.pyc
+frontend/node_modules/
+frontend/.next/
+frontend/playwright-report/
+frontend/test-results*/
+*.tsbuildinfo

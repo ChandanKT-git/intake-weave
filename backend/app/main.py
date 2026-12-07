@@ -73,7 +73,7 @@ app = FastAPI(
     lifespan=lifespan,
 )
 app.add_middleware(LocalOnlyMiddleware)
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "[::1]"])
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=settings.allowed_hosts)
 app.include_router(cases.router, prefix="/api")
 app.include_router(documents.router, prefix="/api")
 app.include_router(review.router, prefix="/api")

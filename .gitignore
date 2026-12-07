@@ -11,4 +11,5 @@ frontend/playwright-report/
 frontend/test-results*/
 *.tsbuildinfo
 .hallmark/
+brag-output/
 .DS_Store
